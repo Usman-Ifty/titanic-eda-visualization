@@ -10,7 +10,9 @@ This project presents a complete exploratory data analysis of the Titanic passen
 
 The work is structured across five parts, each building on the last. No auto-EDA libraries were used. Every visualization was hand-coded using `pandas`, `numpy`, `matplotlib`, and `seaborn`.
 
-**Key finding:** Survival on the Titanic was not random. It was determined by three compounding factors — sex, passenger class, and age — operating simultaneously. Women survived at nearly four times the rate of men. First-class passengers survived at over twice the rate of third-class passengers. Children had the highest survival rate of any age group. And where all three factors aligned against a passenger — male, third class, adult — the survival rate fell to approximately 13%.
+**Key finding:** Survival on the Titanic was not random. It was determined by three compounding factors — sex, passenger class, age, and family structure.
+
+[**Full Analysis on Medium**](https://medium.com/@muawan125/the-numbers-behind-the-titanic-what-data-science-reveals-about-who-survived-and-why-82ff3ff2cb4f)
 
 ---
 
@@ -19,9 +21,9 @@ The work is structured across five parts, each building on the last. No auto-EDA
 ```
 titanic-eda/
 │
-├── UsmanIfty_A2_DataViz.ipynb      # Main Jupyter Notebook — all code, charts, interpretations
-├── titanic_eda_report.html         # Self-contained HTML frontend — all charts embedded
-├── README.md                       # This file
+├── UsmanIfty_A2_DataViz (1).ipynb      # Main Jupyter Notebook — all code, charts, interpretations
+├── titanic_eda_final.html              # Self-contained HTML frontend — all charts embedded
+├── README.md                           # This file
 └── requirements.txt                # Python dependencies
 ```
 
@@ -164,20 +166,20 @@ pip install pandas numpy matplotlib seaborn jupyter
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/titanic-eda.git
-cd titanic-eda
+git clone https://github.com/Usman-Ifty/titanic-eda-visualization.git
+cd titanic-eda-visualization
 
 # Launch Jupyter
-jupyter notebook UsmanIfty_A2_DataViz.ipynb
+jupyter notebook "UsmanIfty_A2_DataViz (1).ipynb"
 ```
 
 Or open directly in Google Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/titanic-eda/blob/main/UsmanIfty_A2_DataViz.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Usman-Ifty/titanic-eda-visualization/blob/main/UsmanIfty_A2_DataViz%20(1).ipynb)
 
 ### Viewing the HTML Report
 
-Open `titanic_eda_report.html` in any browser. The file is fully self-contained — all 22 charts are embedded as base64 images. No internet connection or Python installation required.
+Open `titanic_eda_final.html` in any browser. The file is fully self-contained — all 22 charts are embedded as base64 images. No internet connection or Python installation required.
 
 ---
 
